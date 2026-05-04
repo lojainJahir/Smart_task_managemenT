@@ -1,0 +1,16 @@
+C:\Users\Pc\OneDrive - Umm Al-Qura University\Documents\Desktop\code 3\code 3\src\main\java\taskmanager\api\SchedulePlanner.java
+C:\Users\Pc\OneDrive - Umm Al-Qura University\Documents\Desktop\code 3\code 3\src\main\java\taskmanager\api\ScheduleRecommendation.java
+C:\Users\Pc\OneDrive - Umm Al-Qura University\Documents\Desktop\code 3\code 3\src\main\java\taskmanager\api\Task.java
+C:\Users\Pc\OneDrive - Umm Al-Qura University\Documents\Desktop\code 3\code 3\src\main\java\taskmanager\api\TaskManager.java
+C:\Users\Pc\OneDrive - Umm Al-Qura University\Documents\Desktop\code 3\code 3\src\main\java\taskmanager\api\TaskService.java
+C:\Users\Pc\OneDrive - Umm Al-Qura University\Documents\Desktop\code 3\code 3\src\main\java\taskmanager\api\WeatherForecast.java
+C:\Users\Pc\OneDrive - Umm Al-Qura University\Documents\Desktop\code 3\code 3\src\main\java\taskmanager\exceptions\InvalidTaskException.java
+C:\Users\Pc\OneDrive - Umm Al-Qura University\Documents\Desktop\code 3\code 3\src\main\java\taskmanager\exceptions\TaskNotFoundException.java
+C:\Users\Pc\OneDrive - Umm Al-Qura University\Documents\Desktop\code 3\code 3\src\main\java\taskmanager\exceptions\WeatherAPIException.java
+C:\Users\Pc\OneDrive - Umm Al-Qura University\Documents\Desktop\code 3\code 3\src\main\java\taskmanager\impl\DefaultSchedulePlanner.java
+C:\Users\Pc\OneDrive - Umm Al-Qura University\Documents\Desktop\code 3\code 3\src\main\java\taskmanager\impl\DefaultTaskManager.java
+C:\Users\Pc\OneDrive - Umm Al-Qura University\Documents\Desktop\code 3\code 3\src\main\java\taskmanager\impl\DefaultTaskManagerBuilder.java
+C:\Users\Pc\OneDrive - Umm Al-Qura University\Documents\Desktop\code 3\code 3\src\main\java\taskmanager\impl\InMemoryTaskService.java
+C:\Users\Pc\OneDrive - Umm Al-Qura University\Documents\Desktop\code 3\code 3\src\main\java\taskmanager\MainApp.java
+C:\Users\Pc\OneDrive - Umm Al-Qura University\Documents\Desktop\code 3\code 3\src\main\java\taskmanager\services\WeatherService.java
+C:\Users\Pc\OneDrive - Umm Al-Qura University\Documents\Desktop\code 3\code 3\src\main\java\taskmanager\ui\SmartTaskManagerFrame.java

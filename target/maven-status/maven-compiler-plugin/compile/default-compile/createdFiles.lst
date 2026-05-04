@@ -1,0 +1,11 @@
+taskmanager\impl\DefaultTaskManager.class
+taskmanager\impl\DefaultTaskManagerBuilder.class
+taskmanager\api\WeatherForecast.class
+taskmanager\api\TaskManager.class
+taskmanager\impl\DefaultSchedulePlanner.class
+taskmanager\api\ScheduleRecommendation.class
+taskmanager\impl\InMemoryTaskService.class
+taskmanager\api\SchedulePlanner.class
+taskmanager\api\Task.class
+taskmanager\api\TaskManager$TaskManagerBuilder.class
+taskmanager\api\TaskService.class
